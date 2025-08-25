@@ -1,0 +1,58 @@
+html, body {
+    height: 100%; 
+    margin: 0; 
+    display: grid; /* 使用 Grid 布局 */
+    place-items: center; /* 同时水平和垂直居中 */
+}
+
+table {
+    width: auto; /* 可选：设置表格的宽度 */
+    height: auto;
+}
+
+body {
+    background: linear-gradient(rgba(255, 255, 255, 0.5), rgba(255, 255, 255, 0.5)),
+        url('./photos/friends1.png');
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: 100% 100%;
+    background-position: center;
+    font-family: rabbit;
+    letter-spacing: 5px;
+    text-indent: 50px;
+}
+
+.context {
+    margin-left: 10%;
+    margin-right: 10%;
+    border: dotted;
+    border-radius: 7%;
+    border-color: rgb(229, 184, 19);
+    display: flex;
+    padding: 30px;
+}
+
+table,
+th,
+td {
+    border: 1px solid rgb(169, 92, 173);
+    border-radius: 8px;
+}
+
+tr:hover {
+    background-color: rgb(139, 231, 231);
+}
+
+th,
+td {
+    border-style: dashed;
+}
+
+
+tr:nth-child(even) {
+    background-color: #efc4d2;
+}
+
+th:nth-child(even) {
+    background-color: #D6EEEE;
+}

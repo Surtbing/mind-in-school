@@ -1,0 +1,31 @@
+body {
+    font-family: ball;
+    font-size: larger;
+    padding: 50px;
+    color: rgb(21, 21, 21);
+    letter-spacing: 5px;
+    text-indent: 50px;
+}
+
+
+.content {
+    border: dotted;
+    border-radius: 7%;
+    border-color: rgb(229, 184, 19);
+    display: flex;
+    padding: 30px;
+    align-items: center;
+    /* 使文字和图片垂直居中对齐 */
+    margin-bottom: 20px;
+    /* 每个内容块之间留一些间隙 */
+}
+
+.text {
+    margin-right: 10px;
+}
+
+.image {
+    margin: 10px;
+    width: 300px;
+    height: 300px;
+}
