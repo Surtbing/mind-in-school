@@ -12,7 +12,7 @@ table {
 
 body {
     background: linear-gradient(rgba(255, 255, 255, 0.5), rgba(255, 255, 255, 0.5)),
-        url('./photos/friends1.png');
+        url('../../assets/images/characters/friends1.png');
     background-repeat: no-repeat;
     background-attachment: fixed;
     background-size: 100% 100%;

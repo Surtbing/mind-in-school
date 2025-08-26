@@ -65,9 +65,9 @@ div:hover iframe {
 
 @font-face {
     font-family: ball;
-    src: url(../work9/font/ball.ttf);
+    src: url("../../assets/fonts/ball.ttf");
 }
 @font-face {
     font-family: "rabbit";
-    src: url("../work9/font/rabbit.ttf");
+    src: url("../../assets/fonts/rabbit.ttf");
 }
