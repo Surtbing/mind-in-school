@@ -7,7 +7,7 @@
     <meta name="keywords" content="用点心学校">
     <meta name="description" content="这是一个点心学校">
     <meta name="author" content="刘婷婷">
-    <meta http-equiv="refresh" content="30">
+
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>网站首页</title>
     <link rel="icon" type="image/svg+xml" href="../assets/images/ui/icon.svg">
@@ -72,12 +72,18 @@
         </ul>
     </nav>
     <!--<img src="../assets/images/characters/headmaster.png" alt="headmaster">-->
-    <div>
+    <div class="easter-egg-section">
         <h2>大彩蛋！！！网站为大家准备了《用点心学校》这本书，快去阅读一下吧~</h2>
-        <p>欢迎阅读<a href="../assets/docs/" target="book">用点心学校</a></p>
-        <iframe class="book"
-            src="../assets/docs/用点心学校 (林哲璋著, 林哲璋著 , BO2绘, 林哲璋, 2 BO, 林哲璋著 , BO2绘, 林哲璋 etc.) (Z-Library).pdf"
-            name="book" style="border:none;" height="1100px" width="60%"></iframe>
+        <p>
+            <button type="button" onclick="toggleBook()" class="book-toggle-btn">
+                📚 点击查看/隐藏电子书
+            </button>
+        </p>
+        <div id="book-container" class="book-container">
+            <iframe class="book"
+                src="../assets/docs/用点心学校 (林哲璋著, 林哲璋著 , BO2绘, 林哲璋, 2 BO, 林哲璋著 , BO2绘, 林哲璋 etc.) (Z-Library).pdf"
+                name="book" style="border:none;" height="1100px" width="60%"></iframe>
+        </div>
     </div>
 
 </body>
